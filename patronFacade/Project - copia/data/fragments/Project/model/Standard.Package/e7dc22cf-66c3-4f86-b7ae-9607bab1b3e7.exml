@@ -1,0 +1,42 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="subsystem" version="4">
+  <OBJECT>
+    <ID name="subsystem" mc="Standard.Package" uid="e7dc22cf-66c3-4f86-b7ae-9607bab1b3e7"/>
+    <PID name="project" mc="Standard.Package" uid="c9b45617-9427-43cf-8c1d-a87ec511b7c4"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[subsystem]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="FileReader" mc="Standard.Class" uid="67342f82-17be-439b-8fd6-d99842a8d145"/>
+        <COMPID name="FileWriter" mc="Standard.Class" uid="5fcbaf43-aab3-4516-bdd2-f3576539d10c"/>
+        <COMPID name="FileEncryptor" mc="Standard.Class" uid="19ef1ccd-e2f9-46f9-9d39-3283e24a8ff3"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="subsystem Class diagram" mc="Standard.ClassDiagram" uid="1f100a49-f5cb-4686-ba87-afae8f15a04d"/>
+      </COMP>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="888838de-b19a-4e95-a54e-ae23a3235217"/>
+          <ATTRIBUTES>
+            <ATT name="Content"><![CDATA[<Enter note text here>]]></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

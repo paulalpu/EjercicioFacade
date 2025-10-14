@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="project" version="4">
+  <OBJECT>
+    <ID name="project" mc="Standard.Package" uid="c9b45617-9427-43cf-8c1d-a87ec511b7c4"/>
+    <PID name="Project" mc="Standard.Project" uid="619a08d7-7ab8-48b6-aa23-4f38eef59436"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[project]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="facade" mc="Standard.Package" uid="f2db86fe-73db-44c3-bd70-f8a42e55be59"/>
+        <COMPID name="subsystem" mc="Standard.Package" uid="e7dc22cf-66c3-4f86-b7ae-9607bab1b3e7"/>
+        <COMPID name="client" mc="Standard.Package" uid="b3948452-138b-4e97-ab40-537a3d482e28"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="project (PackageContentStructureDiagramTemplate)" mc="Standard.ClassDiagram" uid="48690540-fa76-4229-a3c6-59f73979746b"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

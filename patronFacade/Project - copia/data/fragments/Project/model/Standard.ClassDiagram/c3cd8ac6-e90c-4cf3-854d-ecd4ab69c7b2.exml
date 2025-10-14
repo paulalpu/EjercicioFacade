@@ -1,0 +1,39 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="client Class diagram" version="4">
+  <OBJECT>
+    <ID name="client Class diagram" mc="Standard.ClassDiagram" uid="c3cd8ac6-e90c-4cf3-854d-ecd4ab69c7b2"/>
+    <PID name="client" mc="Standard.Package" uid="b3948452-138b-4e97-ab40-537a3d482e28"/>
+    <ATTRIBUTES>
+      <ATT name="UiDataVersion">13</ATT>
+      <ATT name="UiData"><![CDATA[eJztm21T6jgUx79Kh9m3rfQBKCvXOwqMy4jCgDqz+4ZJ24C5pg2ThKv46TcplCtFay2lOE5fSVN6cpL8/jnnhNr6+exj5TekDJHgR0XXqhXl51lr4PyCLleQJ5oqCl/O4Y8KoTPNJx7EiGgLH2uMA44ePQRmFPga9BAnVIMY+jDgbHXXje5e+uPwurO6rig++EXoZNNvtXLWGlIyh5QvlQD4ojsMlmTBO4ADce8e4AVc+xEsMK6cnLVOogd2Hh3zJYaVrVEYb40i8o7J7zPNJRRqq2dT+NcGzAUe9KLOus98BKcpe7kRJtZPKvCZd5ye8DH8KD+0iQMwj43xZDWapHFTiAGHnnAjNmXXskn5LVvk7IDAA9TT2hgwtl4RxTVdzwZuXYXNqqta7tRU7ZrlqdD1LODUm27DMZJnXVjjVwF5CvrAgTjmwZhTFMwqZy5GAg8l7FpZz0zrJPxm4sgIhr2gTfw5YYiLJXnHfApT7QeEPQqlhT5ifIsSMxvrLgYvL4LxcFR7sT0SnoBgJrFYr5ZVrZ7qRvXU0PVTW/8099bBuZfQrxSW6Fu7fz4eT0bd4ag7nlwPOt3YyLvBwv87lZNXcPnXCM4pZGLygYThWjzyB+/b0V379m7U7aRxaDCcXI4Gd8P73rh30Y87dUEEdyDY2OZ0AdNYPb+93dPsgdSuAKNm1vRmXbXrNahatmOoTejZasO0nTqAllWv1nKQeTuU+dcRdi0HYQ8p8gFd3oSw5arx6mlmfdfT6luYel7uLXKrxDQR02uAAgnInrg2suEqDbM5cOEDFItHBbg3Ucs/YUvxeZddLJ/1ks9EPlcYpDDIHsjTBLk7huKhawow+yAkhqYe4fKJUC8Haxy4jxPGIYVk72gduobfWIDPmwIO4xS4PMMIN5C+0k0zc8BiDE1RKP725mIEGXoBDoaXlCzmxe8CerXcBr7SNrBneNIzngkALvp3FhzOJIaC0POoYX8ue4EwKyPceqUan4c09RlBPpAKUZSUJlG6TUcWZk/Wf5L3Wj1j2S9thvVnhPMgasgfZzMDz6lr/5LnYooDyB+Ilxnm10ubsZ7dEPsa1iOkAwVXrfrhy9bNbCqGMdXtmmmq9akLVKthOaqtWw3VNk3gmLoHvGYeB6m+qDSLzQjKkiD9oV26uJOxzEciNtBAzItwweULIZNLv7duG0dtR1B1wbV+GW8+0HTExL7BJmMtmgrTIxWkRsEFqdDGt2I1R0oPnNwbGWvVVPT+R4IjbLRG0YXqN4M3941WYpAzwSnhzli5oiCANDwrDKkWF/v/dB2vWOvx8JwC7LJi/Vpgh2jsmT4YGWvVdxg9VsJQcMlqlL+0HjdtyFybvUktZEdKFQquyUpsv1SqsHsr1g9i9+IKuSDf045YL7sv0GhruD469U7xS6mRtTz1wQxu3pgIT3ykZGWrfGtiLFtXaOSZFcX18bGEzYJL1VLByQoei6FijHgaGX+HI9O0vh3wzPTDDaaPgkeWsFfGvn4x61DwJFazD5ZCm9tye/O8YLOJRLuHtzLANCxNiI1jy2Ixcf5zTx335XAUhzaSU+dS65//2x1NLs7bV/Kd2ZtO3vHxXSuv1+wPPq9hSDxpKWE4GAy3g+HBs6SdJGXrX1RSZijxN3aj/v4HDFL6aQ==]]></ATT>
+      <ATT name="PreviewData"><![CDATA[data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOcAAABlCAIAAAA57mOkAAAEEElEQVR4nO2cMXLiMABFc4icJDfIJTgBzR7AN/AJaCkotmVmZ+jSU1BTc4jcYNe2ZEkI2RZEMf7Z9+cVDghboGehiJFe/hKilpdnV4CQu4O1RC9YS/SCtUQvWEv0grVEL1hL9IK1RC9YS/QyYe3r2y+AmSlg7fnyCTAbWAt6YC3o0Sj3+88Ra0EJrAU9sLY4p7X/V7euj+2Du6o53u6Cg7vOuavsecCAtUU5Ht4bWauT+fNjUzcfznr/oKzBSbD2CqwtyZCdqb72Uq9sl/y+uYTF6s51a+p+62YoG/uf/gYXAtYWpBsb9B1tyK21Xt/OS2Nk96A59qeir70FawuSb21Ysj023W33rBG064lXhw+sTYG1Bcm21gx/Q7pXxeMHrB0Aa0uSPa5N+421mWBtUabmEDLGtVg7DdYWJ5yvjXXMmUOIrD33wwlXDLAW9MBa0ANrQQ+sBT2wFvTAWtCjjLUAM0NfC2JgLeiBtaAH1oIeWAt6YC3oUcZagJmhrwUxsBb0wFrQA2tBD6wFPbAW9JC0dldNLv07rfvVhQtfJJis4VeqbTawcfvWmOWWZrWwWT7ZFFDffEnS2pyWU2mY4vdV/96b+7ZeV9t1VduV7vutXfTb39JPf+8PM5O1zb2ebJvu8VO/xrrf3sIe+2awc8v2Q/ct3bZQtY2ebZdiZ5a8buzbq5iXmDPY7uqtezDY7CiqbfjWbvbpiMu7czaXCC83We1UZSJrP83ydP+xe2sHm0OF51t7vcmrP7blr3oIv72A3xjLPtu2kPs2DHcYGCnpGbiKF6XdayPYqaDf4MidPEeCZPlUDaeqnarMrbXmwEscWBve2Ip8u7Vur4rXVLcUdkhDxyOtPtT8Tsrxkg+4ZZvf7XZ4T9sny0++l/EHXWXCE6ZHR6G14oOEBfS1k9YGe7llWHvVld5h7fBVYhW8KG7/mMwdjRLlH7M2VRmsXYy13RDCfr7f19eOXyV+yY0o9w4Th8Yw9LWZPHkOYdJa30JdX5hjbb4TYUuPXMU2eTyUbP9Jj0fhY6TLP2Bt5rg2hnHtbNb6L+7VYdfrONGoA3MIYyOE0av4Kpkv983WzyUNT0okhubJ8vt43iCn2onK3GMtcwj/3Xzton65SH5vTFmrPTw4/1RrizeMmx91Pzs9kfHKhL+NxS/ht7FlWws/GawFPbAW9MBa0ANrQQ+sBT2wFvTAWtADa0GPMtYCzAx9LYiBtaAH1oIeWAt6YC3ogbWgB9aCHlgLemAt6IG1oAfWgh5YC3pgLeiBtaAH1oIeWAt6YC3ogbWgB9aCHlgLemAt6IG1oAfWgh5lrAWYma9a69KcCGA2ylhLyHKCtUQvWEv0grVEL1hL9IK1RC9YS/SCtUQvWEv0grVEL/8Aqm25ZGFMzmYAAAAASUVORK5CYII=]]></ATT>
+      <ATT name="JsStructure"><![CDATA[a2535196-865e-48b2-9ed8-738b6ae44605,Standard.Class,10,10,211,81|22f18533-6fca-474b-8147-833ab31dad92,Standard.Operation,18,42,194,15]]></ATT>
+      <ATT name="Name"><![CDATA[client Class diagram]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <LINK relation="Represented">
+        <ID name="Client" mc="Standard.Class" uid="a2535196-865e-48b2-9ed8-738b6ae44605"/>
+        <REFOBJ>
+          <ID name="main" mc="Standard.Operation" uid="22f18533-6fca-474b-8147-833ab31dad92"/>
+        </REFOBJ>
+      </LINK>
+      <COMP relation="Descriptor">
+        <OBJECT>
+          <ID name="" mc="Infrastructure.Note" uid="7c5b73c5-4698-404d-9a96-3f76d47e2847"/>
+          <ATTRIBUTES>
+            <ATT name="Content"></ATT>
+            <ATT name="MimeType"><![CDATA[text/plain]]></ATT>
+            <ATT name="Name"></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <LINK relation="Model">
+              <FOREIGNID name="description" mc="Infrastructure.NoteType" uid="00000000-0000-3e81-0000-000000000000"/>
+            </LINK>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

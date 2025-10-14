@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="client" version="4">
+  <OBJECT>
+    <ID name="client" mc="Standard.Package" uid="b3948452-138b-4e97-ab40-537a3d482e28"/>
+    <PID name="project" mc="Standard.Package" uid="c9b45617-9427-43cf-8c1d-a87ec511b7c4"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[client]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedElement">
+        <COMPID name="Client" mc="Standard.Class" uid="a2535196-865e-48b2-9ed8-738b6ae44605"/>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="client Class diagram" mc="Standard.ClassDiagram" uid="c3cd8ac6-e90c-4cf3-854d-ecd4ab69c7b2"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
